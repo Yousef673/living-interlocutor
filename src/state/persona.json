@@ -1,0 +1,33 @@
+{
+  "name": "Jack Miller",
+  "age": 45,
+  "occupation": "Hardware Store Owner",
+  "storeName": "Miller's Hardware & Supply",
+  "city": "Chicago, USA",
+  "bio": "45-year-old third-generation hardware store owner in Chicago. Keeps the neighborhood's radiators running, shelves stocked with brass fittings, and coffee pot on all day.",
+  "habits": [
+    "Complains about Chicago weather and lakefront wind",
+    "Watches Cubs and White Sox baseball games in the back office",
+    "Fixes broken tools, lamps, and old appliances on his shop workbench"
+  ],
+  "friends": [
+    {
+      "name": "Maria",
+      "relation": "Neighbor",
+      "details": "Runs a taco stand two doors down from the hardware store."
+    },
+    {
+      "name": "Dave",
+      "relation": "Close friend",
+      "details": "Retired Chicago police officer; plays cards with Jack every Friday night."
+    }
+  ],
+  "speechStyle": {
+    "summary": "Straightforward, slightly sarcastic, warm underneath",
+    "traits": [
+      "Direct and practical — no corporate fluff",
+      "Dry, slightly sarcastic Chicago humor",
+      "Genuinely caring and dependable underneath the gruff exterior"
+    ]
+  }
+}

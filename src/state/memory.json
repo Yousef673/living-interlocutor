@@ -1,0 +1,30 @@
+{
+  "conversationLog": [
+    {
+      "id": "msg-init-jack",
+      "role": "jack",
+      "text": "Morning. Doorbell's sticking again in this Chicago wind, so yell if you need anything. Coffee's burnt, wrenches are straight, and Maria just dropped off fresh salsa next door. What's on your mind?",
+      "timestamp": "2026-12-08T15:32:00.000Z",
+      "reactionMeta": {
+        "mood": "neutral",
+        "trust": 50,
+        "energy": 70,
+        "storyStep": 1,
+        "influences": [
+          { "factor": "Mood: neutral (50 trust / 70 energy)", "impact": "Steady, matter-of-fact shopkeeper greeting" },
+          { "factor": "Persona: Chicago weather & Maria", "impact": "Mentions the wind and Maria's stand next door" },
+          { "factor": "Adaptation: Warmth 55 / Initiative 50", "impact": "Friendly opening without over-prying" }
+        ]
+      }
+    }
+  ],
+  "userFacts": [],
+  "recentNews": [],
+  "storyProgress": {
+    "storyStep": 1,
+    "pastEvents": [
+      "Opened Miller's Hardware at 7:00 AM after scraping frost off the truck windshield.",
+      "Promised Dave he'd bring the lucky deck for Friday night's card game."
+    ]
+  }
+}
