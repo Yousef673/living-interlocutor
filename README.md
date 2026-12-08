@@ -147,9 +147,11 @@ Every reply records a `reactionMeta` snapshot rendered in the **"Why did he reac
 
 ## AI Work History
 
-> _Placeholder: Add your AI collaboration log, prompts, model notes, and milestone changelog here._
+For the full chronological log of prompts, architectural decisions, and AI iterations used to build this project, please see the [AI_HISTORY.md](./AI_HISTORY.md) file in the root of this repository.
 
-- **Milestone 1:** Project scaffold (React + Vite), 3-layer JSON state model (`persona.json`, `mood.json`, `memory.json`), `stateManager.js`, responsive UI layout, and mock replies.
-- **Milestone 2:** Integrated `@google/generative-ai`, `.env` key configuration, full state-aware system prompt, heuristic state updates, and live `reactionMeta` explanations.
-- **Milestone 3:** Integrated Axios Chicago RSS feed (`axios` + `DOMParser`), CORS proxy + dev fallback, news card deduplication, memory injection, and resilient news error banner / simulation.
-- **Milestone 4:** Documentation (`README.md`).
+**Milestone Summary:**
+
+* **Milestone 1:** Project scaffold (React + Vite), 3-layer JSON state model (`persona.json`, `mood.json`, `memory.json`), `stateManager.js`, responsive UI layout, and mock replies.
+* **Milestone 2:** Integrated `@google/generative-ai`, `.env` key configuration, full state-aware system prompt, heuristic state updates, and live `reactionMeta` explanations.
+* **Milestone 3:** Integrated Axios Chicago RSS feed (`axios` + `DOMParser`), CORS proxy + dev fallback, news card deduplication, memory injection, and resilient news error banner / simulation.
+* **Milestone 4:** UI Polish, Framer Motion animations (dynamic mood SVG avatar, bouncing typing indicator, message slide-in), and final documentation.
